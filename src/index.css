@@ -1,0 +1,46 @@
+body {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+/* Bouton Favori (non favori) */
+.btn-favori {
+  background-color: #fff;
+  border: 1px solid #adb5bd;
+  color: #6c757d;
+}
+
+.btn-favori:hover,
+.btn-favori:focus {
+  background-color: #6c757d;
+  border-color: #6c757d;
+  color: #fff;
+}
+
+/* Bouton Favori (film en favori) */
+.btn-favori-actif {
+  background-color: #fff;
+  border-color: #be0e43;
+  color: #be0e43;
+}
+
+.btn-favori-actif:hover,
+.btn-favori-actif:focus {
+  background-color: #be0e43;
+  border-color: #be0e43;
+  color: #fff;
+}
+
+/* Bouton Supprimer */
+.btn-supprimer {
+  background-color: #be0e43;
+  border: 1px solid #be0e43;
+  color: #fff;
+}
+
+.btn-supprimer:hover,
+.btn-supprimer:focus {
+  background-color: #9c0b37;
+  border-color: #9c0b37;
+  color: #fff;
+}
